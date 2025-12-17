@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.PZ12">
         <activity
+            android:name=".my_smart"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
