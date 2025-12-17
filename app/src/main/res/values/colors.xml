@@ -11,4 +11,6 @@
     <color name="blue">#079494</color>
     <color name="dark_blue">#071e94</color>
     <color name="red">#ff0505</color>
+    <color name="light_blue">#d7effe</color>
+    <color name="yellow">#d6e8b9</color>
 </resources>

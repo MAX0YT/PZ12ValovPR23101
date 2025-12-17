@@ -20,4 +20,7 @@
     <string name="short_info_ico">Краткая информация</string>
     <string name="info">Информация</string>
     <string name="info_ico">Информация</string>
+    <string name="lock_ico">Закрепить</string>
+    <string name="home_ico">Домой</string>
+    <string name="address">https://developer.android.com</string>
 </resources>
