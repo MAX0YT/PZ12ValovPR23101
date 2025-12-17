@@ -9,6 +9,7 @@
     <string name="time">30 min</string>
     <string name="time_ico">Время</string>
     <string name="steps">1583 steps</string>
+    <string name="steps2">112576 steps</string>
     <string name="steps_ico">Шаги</string>
     <string name="weight">62 kg</string>
     <string name="weight_ico">Вес</string>
@@ -18,6 +19,4 @@
     <string name="routes_ico">Ваши маршруты</string>
     <string name="short_info">Краткая информация</string>
     <string name="short_info_ico">Краткая информация</string>
-    <string name="info">Информация</string>
-    <string name="info_ico">Информация</string>
 </resources>

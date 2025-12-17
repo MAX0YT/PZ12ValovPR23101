@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.PZ12">
         <activity
-            android:name=".web"
+            android:name=".map"
             android:exported="false" />
         <activity
             android:name=".my_smart"

@@ -22,7 +22,7 @@ public class my_smart extends AppCompatActivity {
         short_info.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Intent intent = new Intent(my_smart.this, web.class);
+                Intent intent = new Intent(my_smart.this, map.class);
                 startActivity(intent);
             }
         });
